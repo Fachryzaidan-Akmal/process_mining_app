@@ -1,0 +1,5 @@
+pm4py>=2.7
+pandas>=2.0
+numpy
+pillow
+rustxes
